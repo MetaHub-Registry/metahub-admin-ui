@@ -50,6 +50,7 @@ hand: run `.github/scripts/third-party-notices.sh > THIRD_PARTY_NOTICES.md`.
 | `@humanfs/types@0.15.0` | Apache-2.0 | https://github.com/humanwhocodes/humanfs |
 | `@humanwhocodes/module-importer@1.0.1` | Apache-2.0 | https://github.com/humanwhocodes/module-importer |
 | `@humanwhocodes/retry@0.4.3` | Apache-2.0 | https://github.com/humanwhocodes/retry |
+| `@isaacs/nonrecursive-glob-match@1.1.0` | BlueOak-1.0.0 |  |
 | `@jridgewell/gen-mapping@0.3.13` | MIT | https://github.com/jridgewell/sourcemaps |
 | `@jridgewell/remapping@2.3.5` | MIT | https://github.com/jridgewell/sourcemaps |
 | `@jridgewell/resolve-uri@3.1.2` | MIT | https://github.com/jridgewell/resolve-uri |
@@ -76,16 +77,16 @@ hand: run `.github/scripts/third-party-notices.sh > THIRD_PARTY_NOTICES.md`.
 | `@types/node@24.13.5` | MIT | https://github.com/DefinitelyTyped/DefinitelyTyped |
 | `@types/react-dom@19.3.0` | MIT | https://github.com/DefinitelyTyped/DefinitelyTyped |
 | `@types/react@19.3.0` | MIT | https://github.com/DefinitelyTyped/DefinitelyTyped |
-| `@typescript-eslint/eslint-plugin@8.72.0` | MIT | https://github.com/typescript-eslint/typescript-eslint |
-| `@typescript-eslint/parser@8.72.0` | MIT | https://github.com/typescript-eslint/typescript-eslint |
-| `@typescript-eslint/project-service@8.72.0` | MIT | https://github.com/typescript-eslint/typescript-eslint |
-| `@typescript-eslint/scope-manager@8.72.0` | MIT | https://github.com/typescript-eslint/typescript-eslint |
-| `@typescript-eslint/tsconfig-utils@8.72.0` | MIT | https://github.com/typescript-eslint/typescript-eslint |
-| `@typescript-eslint/type-utils@8.72.0` | MIT | https://github.com/typescript-eslint/typescript-eslint |
-| `@typescript-eslint/types@8.72.0` | MIT | https://github.com/typescript-eslint/typescript-eslint |
-| `@typescript-eslint/typescript-estree@8.72.0` | MIT | https://github.com/typescript-eslint/typescript-eslint |
-| `@typescript-eslint/utils@8.72.0` | MIT | https://github.com/typescript-eslint/typescript-eslint |
-| `@typescript-eslint/visitor-keys@8.72.0` | MIT | https://github.com/typescript-eslint/typescript-eslint |
+| `@typescript-eslint/eslint-plugin@8.74.0` | MIT | https://github.com/typescript-eslint/typescript-eslint |
+| `@typescript-eslint/parser@8.74.0` | MIT | https://github.com/typescript-eslint/typescript-eslint |
+| `@typescript-eslint/project-service@8.74.0` | MIT | https://github.com/typescript-eslint/typescript-eslint |
+| `@typescript-eslint/scope-manager@8.74.0` | MIT | https://github.com/typescript-eslint/typescript-eslint |
+| `@typescript-eslint/tsconfig-utils@8.74.0` | MIT | https://github.com/typescript-eslint/typescript-eslint |
+| `@typescript-eslint/type-utils@8.74.0` | MIT | https://github.com/typescript-eslint/typescript-eslint |
+| `@typescript-eslint/types@8.74.0` | MIT | https://github.com/typescript-eslint/typescript-eslint |
+| `@typescript-eslint/typescript-estree@8.74.0` | MIT | https://github.com/typescript-eslint/typescript-eslint |
+| `@typescript-eslint/utils@8.74.0` | MIT | https://github.com/typescript-eslint/typescript-eslint |
+| `@typescript-eslint/visitor-keys@8.74.0` | MIT | https://github.com/typescript-eslint/typescript-eslint |
 | `@vitejs/plugin-react@6.1.2` | MIT | https://github.com/vitejs/vite-plugin-react |
 | `@vitest/coverage-v8@5.0.5` | MIT | https://github.com/vitest-dev/vitest |
 | `@vitest/istanbul-lib-coverage@1.0.2` | MIT | https://github.com/vitest-dev/istanbuljs |
@@ -107,7 +108,7 @@ hand: run `.github/scripts/third-party-notices.sh > THIRD_PARTY_NOTICES.md`.
 | `baseline-browser-mapping@2.11.24` | Apache-2.0 | https://github.com/web-platform-dx/baseline-browser-mapping |
 | `bidi-js@1.1.0` | MIT | https://github.com/lojjic/bidi-js |
 | `brace-expansion@1.1.21` | MIT | https://github.com/juliangruber/brace-expansion |
-| `brace-expansion@5.0.12` | MIT | https://github.com/juliangruber/brace-expansion |
+| `brace-expansion@5.1.2` | MIT | https://github.com/juliangruber/brace-expansion |
 | `browserslist@4.29.0` | MIT | https://github.com/browserslist/browserslist |
 | `callsites@3.1.0` | MIT | https://github.com/sindresorhus/callsites |
 | `caniuse-lite@1.0.30001810` | CC-BY-4.0 | https://github.com/browserslist/caniuse-lite |
@@ -118,7 +119,7 @@ hand: run `.github/scripts/third-party-notices.sh > THIRD_PARTY_NOTICES.md`.
 | `concat-map@0.0.1` | MIT | https://github.com/substack/node-concat-map |
 | `convert-source-map@2.0.0` | MIT | https://github.com/thlorenz/convert-source-map |
 | `cookie@1.1.1` | MIT | https://github.com/jshttp/cookie |
-| `cross-spawn@7.0.6` | MIT | https://github.com/moxystudio/node-cross-spawn |
+| `cross-spawn@7.1.2` | MIT | https://github.com/moxystudio/node-cross-spawn |
 | `css-tree@3.2.1` | MIT | https://github.com/csstree/csstree |
 | `css.escape@1.5.1` | MIT | https://github.com/mathiasbynens/CSS.escape |
 | `csstype@3.2.3` | MIT | https://github.com/frenic/csstype |
@@ -168,7 +169,7 @@ hand: run `.github/scripts/third-party-notices.sh > THIRD_PARTY_NOTICES.md`.
 | `hermes-parser@0.25.1` | MIT | https://github.com/facebook/hermes |
 | `html-encoding-sniffer@6.0.0` | MIT | https://github.com/jsdom/html-encoding-sniffer |
 | `ignore@5.3.2` | MIT | https://github.com/kaelzhang/node-ignore |
-| `ignore@7.0.13` | MIT | https://github.com/kaelzhang/node-ignore |
+| `ignore@7.0.17` | MIT | https://github.com/kaelzhang/node-ignore |
 | `import-fresh@3.3.1` | MIT | https://github.com/sindresorhus/import-fresh |
 | `imurmurhash@0.1.4` | MIT | https://github.com/jensyt/imurmurhash-js |
 | `indent-string@4.0.0` | MIT | https://github.com/sindresorhus/indent-string |
@@ -202,7 +203,7 @@ hand: run `.github/scripts/third-party-notices.sh > THIRD_PARTY_NOTICES.md`.
 | `magicast@0.5.5` | MIT | https://github.com/unjs/magicast |
 | `mdn-data@2.27.1` | CC0-1.0 | https://github.com/mdn/data |
 | `min-indent@1.0.1` | MIT | https://github.com/thejameskyle/min-indent |
-| `minimatch@10.2.6` | BlueOak-1.0.0 | https://github.com/isaacs/minimatch |
+| `minimatch@11.0.10` | BlueOak-1.0.0 | https://github.com/isaacs/minimatch |
 | `minimatch@3.1.5` | ISC | https://github.com/isaacs/minimatch |
 | `ms@2.1.3` | MIT | https://github.com/vercel/ms |
 | `nanoid@3.3.20` | MIT | https://github.com/ai/nanoid |
@@ -224,8 +225,8 @@ hand: run `.github/scripts/third-party-notices.sh > THIRD_PARTY_NOTICES.md`.
 | `punycode@2.3.1` | MIT | https://github.com/mathiasbynens/punycode.js |
 | `react-dom@19.3.1` | MIT | https://github.com/react/react |
 | `react-is@17.0.2` | MIT | https://github.com/facebook/react |
-| `react-router-dom@7.18.4` | MIT | https://github.com/remix-run/react-router |
-| `react-router@7.18.4` | MIT | https://github.com/remix-run/react-router |
+| `react-router-dom@7.18.7` | MIT | https://github.com/remix-run/react-router |
+| `react-router@7.18.7` | MIT | https://github.com/remix-run/react-router |
 | `react@19.3.1` | MIT | https://github.com/react/react |
 | `redent@3.0.0` | MIT | https://github.com/sindresorhus/redent |
 | `require-from-string@2.0.2` | MIT | https://github.com/floatdrop/require-from-string |
@@ -234,8 +235,8 @@ hand: run `.github/scripts/third-party-notices.sh > THIRD_PARTY_NOTICES.md`.
 | `saxes@6.0.0` | ISC | https://github.com/lddubeau/saxes |
 | `scheduler@0.28.0` | MIT | https://github.com/react/react |
 | `semver@6.3.1` | ISC | https://github.com/npm/node-semver |
-| `semver@7.8.5` | ISC | https://github.com/npm/node-semver |
-| `set-cookie-parser@2.7.2` | MIT | https://github.com/nfriedly/set-cookie-parser |
+| `semver@7.8.6` | ISC | https://github.com/npm/node-semver |
+| `set-cookie-parser@2.7.3` | MIT | https://github.com/nfriedly/set-cookie-parser |
 | `shebang-command@2.0.0` | MIT | https://github.com/kevva/shebang-command |
 | `shebang-regex@3.0.0` | MIT | https://github.com/sindresorhus/shebang-regex |
 | `source-map-js@1.2.2` | BSD-3-Clause | https://github.com/7rulnik/source-map-js |
@@ -256,7 +257,7 @@ hand: run `.github/scripts/third-party-notices.sh > THIRD_PARTY_NOTICES.md`.
 | `tr46@6.0.0` | MIT | https://github.com/jsdom/tr46 |
 | `ts-api-utils@2.5.0` | MIT | https://github.com/JoshuaKGoldberg/ts-api-utils |
 | `type-check@0.4.0` | MIT | https://github.com/gkz/type-check |
-| `typescript-eslint@8.72.0` | MIT | https://github.com/typescript-eslint/typescript-eslint |
+| `typescript-eslint@8.74.0` | MIT | https://github.com/typescript-eslint/typescript-eslint |
 | `typescript@5.9.3` | Apache-2.0 | https://github.com/microsoft/TypeScript |
 | `undici-types@7.18.2` | MIT | https://github.com/nodejs/undici |
 | `undici@7.30.1` | MIT | https://github.com/nodejs/undici |
