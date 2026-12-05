@@ -10,6 +10,12 @@ metahub-api consumes this surface at token-mint time
 (`GET /api/v1/resolve?ip=`) and fail-opens to `generic` on any non-200 —
 this service **never 5xxes the resolve path**.
 
+Part of [MetaHub Registry](https://github.com/MetaHub-Registry) — a profile-aware
+OCI registry.
+[Documentation](https://docs.metahub-registry.org/) ·
+[Quickstart](https://docs.metahub-registry.org/quickstart/)
+
+
 Architecture: one static Go binary serving the versioned JSON API
 (`/api/v1/*`, chi + logrus) **and** the embedded Vite SPA
 (`go:embed all:dist`). v0 is read-only from YAML config; growth path:
